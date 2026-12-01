@@ -1,0 +1,68 @@
+{
+  "version": "2.2",
+  "graine": 42,
+  "categorie": "metal_nut",
+  "dossier_donnees": null,
+  "dossier_modeles": "modeles",
+  "dossier_resultats": "resultats",
+  "dossier_journaux": "journaux",
+  "methodes": [
+    "autoencodeur",
+    "patchcore"
+  ],
+  "protocole": {
+    "mode": "fpr",
+    "part_validation": 0.1,
+    "part_calibration_normale": 0.1,
+    "fpr_cible": 0.05,
+    "part_calibration_test": 0.5,
+    "effectifs_attendus": {
+      "train": 176,
+      "val": 22,
+      "calib_normale": 22,
+      "test_final": 115
+    }
+  },
+  "autoencodeur": {
+    "taille": 256,
+    "canaux_latents": 128,
+    "epochs": 40,
+    "lr": 0.001,
+    "ordonnanceur": null,
+    "batch": 16,
+    "variantes": [
+      "mse",
+      "ssim"
+    ],
+    "lambda_ssim": 1.0,
+    "variante_par_defaut": "mse",
+    "sigma_lissage": 4
+  },
+  "patchcore": {
+    "taille": 224,
+    "couches": [
+      "layer2",
+      "layer3"
+    ],
+    "ratio_coreset": 0.1,
+    "dim_projection": 128,
+    "sigma_lissage": 4,
+    "poids_backbone": "imagenet",
+    "etude_coreset": [
+      0.01,
+      0.05,
+      0.1
+    ]
+  },
+  "evaluation": {
+    "taille_cartes": 256,
+    "latence_echauffement": 10,
+    "latence_iterations": 50,
+    "workers": 2
+  },
+  "verification": {
+    "images_par_type": 2,
+    "tolerance_relative": 0.001,
+    "objectif_reponse_ms": 2000
+  }
+}

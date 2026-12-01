@@ -1,0 +1,25 @@
+{
+  "couches": [
+    "layer2",
+    "layer3"
+  ],
+  "ratio_coreset": 0.1,
+  "dim_projection": 128,
+  "taille_entree": 224,
+  "taille_sortie": 256,
+  "sigma": 4,
+  "poids_backbone": "imagenet",
+  "provenance_poids": {
+    "fichier": "wide_resnet50_2-95faca4d.pth",
+    "sha256": "95faca4d11227dddf8633dbb5ff6c8a9003c1aa5b8945c73834b8007b10950b8",
+    "source": "https://download.pytorch.org/models/wide_resnet50_2-95faca4d.pth"
+  },
+  "taille_banque": [
+    13799,
+    1536
+  ],
+  "nb_descripteurs_initial": 137984,
+  "duree_construction_s": 379.3057496547699,
+  "taille_fichier_mo": 42.392738,
+  "score_image": "maximum des distances au plus proche voisin (sans la pondération de la publication)"
+}

@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+numpy
+scipy
+scikit-learn
+matplotlib
+pandas
+Pillow
+streamlit>=1.30

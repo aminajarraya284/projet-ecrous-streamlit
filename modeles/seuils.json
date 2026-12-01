@@ -1,0 +1,38 @@
+{
+  "mode": "fpr",
+  "fpr_cible": 0.05,
+  "modeles": {
+    "autoencodeur_mse": {
+      "methode": "autoencodeur",
+      "n_calib_normale": 22,
+      "seuil": 0.14649595320224765,
+      "regle": "quantile 95 % des scores normaux de calibration",
+      "seuil_pixel": 0.10748942941427231,
+      "carte_min": 0.0034763021394610405,
+      "carte_max": 0.18311994150280955
+    },
+    "autoencodeur_ssim": {
+      "methode": "autoencodeur",
+      "n_calib_normale": 22,
+      "seuil": 0.211540162563324,
+      "regle": "quantile 95 % des scores normaux de calibration",
+      "seuil_pixel": 0.1553458571434021,
+      "carte_min": 0.0024350471794605255,
+      "carte_max": 0.2734852135181427
+    },
+    "patchcore": {
+      "methode": "patchcore",
+      "n_calib_normale": 22,
+      "seuil": 2.021527767181397,
+      "regle": "quantile 95 % des scores normaux de calibration",
+      "seuil_pixel": 1.8712505102157593,
+      "carte_min": 0.8111187219619751,
+      "carte_max": 2.526909708976746
+    }
+  },
+  "provenance": "calib_normale : écrous normaux de train/good jamais vus à l'apprentissage",
+  "autoencodeur_retenu": {
+    "variante": "mse",
+    "raison": "variante pré-déclarée (aucun défaut disponible hors test final pour comparer)"
+  }
+}

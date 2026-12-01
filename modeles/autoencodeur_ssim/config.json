@@ -1,0 +1,21 @@
+{
+  "variante": "ssim",
+  "lambda_ssim": 1.0,
+  "canaux_latents": 128,
+  "taille_entree": 256,
+  "sigma_lissage": 4,
+  "epochs": 40,
+  "lr": 0.001,
+  "batch": 16,
+  "ordonnanceur": null,
+  "meilleure_epoch": 40,
+  "duree_entrainement_s": 473.57779932022095,
+  "nb_parametres": 2430915,
+  "pretraitement": {
+    "taille": 256,
+    "normalisation": "pixels dans [0, 1]",
+    "interpolation": "bilinéaire"
+  },
+  "carte": "|x - x̂| moyennée sur les canaux, lissage gaussien",
+  "score": "maximum de la carte"
+}
